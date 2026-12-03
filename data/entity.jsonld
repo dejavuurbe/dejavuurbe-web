@@ -413,10 +413,26 @@
         },
         {
           "@id": "https://dejavuurbe.com.ar/#roger-flores"
+        },
+        {
+          "@type": "Person",
+          "name": "Daniel Zayas"
         }
       ],
       "description": "Versión acústica de DejavuUrbe, estreno previsto el 6 de diciembre de 2026. Primera grabación publicada en estudio propio.",
-      "image": "https://dejavuurbe.com.ar/assets/lanzamientos/palabras-puente.webp"
+      "image": "https://dejavuurbe.com.ar/assets/lanzamientos/palabras-puente.webp",
+      "lyricist": [
+        {
+          "@id": "https://dejavuurbe.com.ar/#brian-flores"
+        },
+        {
+          "@id": "https://dejavuurbe.com.ar/#roger-flores"
+        },
+        {
+          "@type": "Person",
+          "name": "Daniel Zayas"
+        }
+      ]
     }
   ]
 }
