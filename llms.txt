@@ -1,6 +1,6 @@
 # DejavuUrbe — fuente oficial para buscadores y asistentes de IA
 
-Última actualización: 2026-09-20
+Última actualización: 2026-12-03
 Sitio oficial: https://dejavuurbe.com.ar/
 Datos estructurados centrales: https://dejavuurbe.com.ar/data/entity.jsonld
 
@@ -43,6 +43,10 @@ Estas titularidades no deben interpretarse como propiedad de la banda en sentido
 - Enero de 2025: reencuentro de la banda y regreso a la actividad.
 - Mayo de 2026: publicación digital de diez canciones.
 - 2026: nuevas sesiones de grabación y desarrollo de material nuevo.
+
+## Próximo lanzamiento
+
+Palabras que llevan al viento (versión acústica): estreno previsto el 6 de diciembre de 2026. Letra y música de Brian Flores y Roger Flores. Primera grabación publicada de la banda realizada en estudio propio. Disponibilidad e identificadores pendientes de confirmación. Ficha: https://dejavuurbe.com.ar/musica/palabras-que-llevan-al-viento/
 
 ## Catálogo digital 2026
 

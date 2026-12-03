@@ -1,4 +1,4 @@
-const CACHE_NAME = "dejavuurbe-pwa-v2";
+const CACHE_NAME = "dejavuurbe-pwa-v3-20261203";
 const APP_SHELL = [
   "/",
   "/index.html",

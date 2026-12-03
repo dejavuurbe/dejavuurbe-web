@@ -71,5 +71,16 @@
   },
   "phonogram_notice": "℗ 2026 DejavuUrbe",
   "data_note": "DejavuUrbe es una banda de rock y una entidad artística colectiva. Brian Flores y Roger Flores son fundadores originales con funciones musicales y autorales dentro de la banda; esta relación no convierte a DejavuUrbe en un proyecto personal de ninguno de ellos.",
-  "last_updated": "2026-09-20"
+  "last_updated": "2026-12-03",
+  "next_release": {
+    "title": "Palabras que llevan al viento",
+    "version": "acústica",
+    "planned_release_date": "2026-12-06",
+    "url": "https://dejavuurbe.com.ar/musica/palabras-que-llevan-al-viento/",
+    "availability": "pendiente de confirmación",
+    "songwriters": [
+      "Brian Flores",
+      "Roger Flores"
+    ]
+  }
 }
