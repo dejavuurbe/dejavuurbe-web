@@ -43,7 +43,8 @@
         "https://www.facebook.com/profile.php?id=61578015827932",
         "https://www.discogs.com/label/4655592-DejavuUrbe",
         "https://www.vowave.com/DejavuUrbe",
-        "https://musicbrainz.org/artist/501f158f-7f8a-4ea5-92c2-a7993edc0bc7"
+        "https://musicbrainz.org/artist/501f158f-7f8a-4ea5-92c2-a7993edc0bc7",
+        "https://open.spotify.com/artist/1KfJ1QZz1n3SPIZx1CEXx1"
       ]
     },
     {
@@ -85,7 +86,7 @@
       "@type": "ItemList",
       "@id": "https://dejavuurbe.com.ar/musica/#catalogo",
       "name": "Catálogo digital 2026 de DejavuUrbe",
-      "numberOfItems": 10,
+      "numberOfItems": 11,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -395,6 +396,22 @@
               "https://dejavuurbe.bandcamp.com/track/luna-acustico",
               "https://musicbrainz.org/recording/9df2dce5-4098-473f-8371-15b75ffde2a1"
             ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "MusicRecording",
+            "@id": "https://dejavuurbe.com.ar/musica/palabras-que-llevan-al-viento/#grabacion",
+            "name": "Palabras que llevan al viento (versión acústica)",
+            "url": "https://dejavuurbe.com.ar/musica/palabras-que-llevan-al-viento/",
+            "byArtist": {
+              "@id": "https://dejavuurbe.com.ar/#dejavuurbe"
+            },
+            "datePublished": "2026-12-06",
+            "duration": "PT2M56S",
+            "sameAs": "https://open.spotify.com/track/4Z0jww3IpXplbJe51pznNQ"
           }
         }
       ]

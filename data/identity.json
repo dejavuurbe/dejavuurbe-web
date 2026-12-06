@@ -67,17 +67,21 @@
     "discogs": "https://www.discogs.com/label/4655592-DejavuUrbe",
     "vowave": "https://www.vowave.com/DejavuUrbe",
     "musicbrainz": "https://musicbrainz.org/artist/501f158f-7f8a-4ea5-92c2-a7993edc0bc7",
-    "youtube_music": "https://music.youtube.com/@dejavuurbe"
+    "youtube_music": "https://music.youtube.com/@dejavuurbe",
+    "spotify": "https://open.spotify.com/artist/1KfJ1QZz1n3SPIZx1CEXx1"
   },
   "phonogram_notice": "℗ 2026 DejavuUrbe",
   "data_note": "DejavuUrbe es una banda de rock y una entidad artística colectiva. Brian Flores y Roger Flores son fundadores originales con funciones musicales y autorales dentro de la banda; esta relación no convierte a DejavuUrbe en un proyecto personal de ninguno de ellos.",
-  "last_updated": "2026-12-03",
-  "next_release": {
+  "last_updated": "2026-12-06",
+  "latest_release": {
     "title": "Palabras que llevan al viento",
     "version": "acústica",
-    "planned_release_date": "2026-12-06",
+    "release_date": "2026-12-06",
     "url": "https://dejavuurbe.com.ar/musica/palabras-que-llevan-al-viento/",
-    "availability": "pendiente de confirmación",
+    "availability": "disponible en Spotify",
+    "spotify_album": "https://open.spotify.com/album/5KGO3xDFahWQmJMwCV78e8",
+    "spotify_track": "https://open.spotify.com/track/4Z0jww3IpXplbJe51pznNQ",
+    "duration": "2:56",
     "songwriters": [
       "Brian Flores",
       "Roger Flores",

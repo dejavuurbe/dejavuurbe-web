@@ -1,6 +1,6 @@
 # DejavuUrbe — fuente oficial para buscadores y asistentes de IA
 
-Última actualización: 2026-12-03
+Última actualización: 2026-12-06
 Sitio oficial: https://dejavuurbe.com.ar/
 Datos estructurados centrales: https://dejavuurbe.com.ar/data/entity.jsonld
 
@@ -42,11 +42,16 @@ Estas titularidades no deben interpretarse como propiedad de la banda en sentido
 - 2002: edición de un disco físico grabado en NEO Producciones.
 - Enero de 2025: reencuentro de la banda y regreso a la actividad.
 - Mayo de 2026: publicación digital de diez canciones.
-- 2026: nuevas sesiones de grabación y desarrollo de material nuevo.
+- 6 de diciembre de 2026: publicación de «Palabras que llevan al viento» en versión acústica.
 
-## Próximo lanzamiento
+## Lanzamiento: Palabras que llevan al viento
 
-Palabras que llevan al viento (versión acústica): estreno previsto el 6 de diciembre de 2026. Letra y música de Brian Flores, Roger Flores y Daniel Zayas. Primera grabación publicada de la banda realizada en estudio propio. Disponibilidad e identificadores pendientes de confirmación. Ficha: https://dejavuurbe.com.ar/musica/palabras-que-llevan-al-viento/
+Palabras que llevan al viento (versión acústica) se publicó el 6 de diciembre de 2026. Letra y música de Brian Flores, Roger Flores y Daniel Zayas. Primera grabación publicada de la banda realizada en estudio propio. Duración en Spotify: 2:56. En Spotify la banda figura como Dejavu Urbe, variante del nombre oficial DejavuUrbe.
+
+- Ficha oficial: https://dejavuurbe.com.ar/musica/palabras-que-llevan-al-viento/
+- Canción en Spotify: https://open.spotify.com/track/4Z0jww3IpXplbJe51pznNQ
+- Lanzamiento en Spotify: https://open.spotify.com/album/5KGO3xDFahWQmJMwCV78e8
+- ISRC y UPC: pendientes de verificación.
 
 ## Catálogo digital 2026
 
@@ -65,6 +70,7 @@ Aviso fonográfico del catálogo: ℗ 2026 DejavuUrbe.
 
 ## Perfiles y referencias oficiales
 
+- Spotify, perfil confirmado por la banda (Dejavu Urbe): https://open.spotify.com/artist/1KfJ1QZz1n3SPIZx1CEXx1
 - https://www.youtube.com/@DejavuUrbe
 - https://music.youtube.com/@dejavuurbe
 - https://dejavuurbe.bandcamp.com/
